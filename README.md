@@ -17,16 +17,15 @@
 
 ```console
 w1s4@localhost:~$ whoami
-w1s4 — aspiring pentester · web, API, Linux
+w1s4 — aspiring pentester · web, API, Linux, AD
 
 w1s4@localhost:~$ cat ./current_focus
-[+] nexrecon        → layered passive/active recon automation for CTF & engagements
-[+] writeups        → daily notes from HTB, Hackviser and DockerLabs
-[+] methodology     → publishing my personal approach to a full box, soon
-[+] AD              → adquiring Active Directory and Windows wxploitation knowledge
+[+] nexrecon        → intelligent layered recon automation for bug bounty & engagements
+[+] writeups        → daily notes from HTB, Hackviser and DockerLabs, following my personal approach.
+[+] AD              → adquiring Active Directory and Windows exploitation knowledge
 
 w1s4@localhost:~$ ./nexrecon --status
-[~] in development — modules landing weekly
+[~] Stable version 0.4.0 released. Try it out!
 
 w1s4@localhost:~$ _
 ```
@@ -50,7 +49,7 @@ I solve machines on Hack The Box with my team, [Blumesec](https://app.hackthebox
 
 ### Nexrecon
 
-Recon automation done in layers — passive first, active second, output normalized between stages so each phase only ever sees clean data. Structured Output in JSON and Markdown. Built for CTF speed and pentesting structure.
+Recon automation done in layers — passive first, active second, structured output between stages with a clean final report (html, json & markdown). Built for Bug bounty and pentesting automatic reconnaisance.
 
 [![Repo](https://img.shields.io/badge/View_repository-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wh1t3w1s4/nexrecon)
 
