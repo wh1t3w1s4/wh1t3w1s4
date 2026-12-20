@@ -17,7 +17,7 @@
 
 ```console
 w1s4@localhost:~$ whoami
-w1s4 — aspiring pentester · web, API, Linux, AD
+w1s4 — aspiring pentester · web, API, Linux, Active Directory
 
 w1s4@localhost:~$ cat ./current_focus
 [+] nexrecon        → intelligent layered recon automation for bug bounty & engagements
@@ -25,7 +25,7 @@ w1s4@localhost:~$ cat ./current_focus
 [+] AD              → adquiring Active Directory and Windows exploitation knowledge
 
 w1s4@localhost:~$ ./nexrecon --status
-[~] Stable version 0.4.0 released. Try it out!
+[~] Stable version 0.6.0 released. Try it out!
 
 w1s4@localhost:~$ _
 ```
@@ -35,7 +35,7 @@ I'm a passionate offensive cybersecurity student, learning and practicing daily.
 
 I write tooling with enphasis toward **web applications, APIs and reconnaissance**, the part of the job most people rush. My approach may be boring: enumerate deeply, map the attack surface properly, keep notes, make sure you got everything. But good recon is what makes the exploitation look clever.
 
-I solve machines on Hack The Box with my team, [Blumesec](https://app.hackthebox.com/public/teams/9882), take notes of each one and publish them in my CTF-writeups repo (releasing when retired), and moderate Blumesec's cybersecurity Discord community. Currently ranked **#37 in Spain** on HTB, and held a spot in the national **top 100 for four consecutive months**.
+I solve machines on Hack The Box with my team, [Blumesec](https://app.hackthebox.com/public/teams/9882), take notes of each one and publish them in my CTF-writeups repo (releasing when retired), and moderate Blumesec's cybersecurity Discord community. Currently ranked **#33 in Spain** on HTB, and held a spot in the national **top 100 for five consecutive months**.
 
 
 ## Certifications & training
@@ -49,7 +49,7 @@ I solve machines on Hack The Box with my team, [Blumesec](https://app.hackthebox
 
 ### Nexrecon
 
-Recon automation done in layers — passive first, active second, structured output between stages with a clean final report (html, json & markdown). Built for Bug bounty and pentesting automatic reconnaisance.
+Recon automation done in layers, structured output between stages with a clean final report (html, json & markdown). Built for Bug bounty and pentesting automatic reconnaisance.
 
 [![Repo](https://img.shields.io/badge/View_repository-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wh1t3w1s4/nexrecon)
 
